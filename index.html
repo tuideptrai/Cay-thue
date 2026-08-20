@@ -1,0 +1,2278 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>⚡ Dead Rails Cày Thuê – Siêu Cấp Vip Pro</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap');
+
+        :root {
+            --bg-primary: #0a0c12;
+            --bg-secondary: #131722;
+            --bg-card: #1a1f2e;
+            --bg-card-hover: #222838;
+            --text-primary: #f8f9fc;
+            --text-secondary: #b8c1d9;
+            --text-muted: #6b7590;
+            --accent-gold: #ffd700;
+            --accent-gold-light: #ffed4a;
+            --accent-gold-dark: #f5b342;
+            --accent-blue: #4f8cf7;
+            --accent-purple: #a78bfa;
+            --accent-green: #34d399;
+            --accent-red: #f87171;
+            --accent-orange: #fb923c;
+            --accent-pink: #f472b6;
+            --accent-cyan: #22d3ee;
+            --shadow-lg: 0 30px 60px -15px rgba(0, 0, 0, 0.8);
+            --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.5);
+            --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.3);
+            --border-subtle: 1px solid rgba(255, 255, 255, 0.08);
+            --radius-xl: 28px;
+            --radius-lg: 20px;
+            --radius-md: 16px;
+            --radius-sm: 12px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --gradient-gold: linear-gradient(135deg, #ffd700, #f5b342);
+            --gradient-purple: linear-gradient(135deg, #a78bfa, #8b5cf6);
+            --gradient-blue: linear-gradient(135deg, #4f8cf7, #3b82f6);
+            --gradient-green: linear-gradient(135deg, #34d399, #10b981);
+            --gradient-red: linear-gradient(135deg, #f87171, #ef4444);
+            --gradient-orange: linear-gradient(135deg, #fb923c, #f97316);
+            --gradient-pink: linear-gradient(135deg, #f472b6, #ec4899);
+            --gradient-cyan: linear-gradient(135deg, #22d3ee, #06b6d4);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Be Vietnam Pro', 'Segoe UI', Roboto, sans-serif;
+            background: var(--bg-primary);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: 
+                radial-gradient(circle at 20% 30%, rgba(255, 215, 0, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(167, 139, 250, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(79, 140, 247, 0.03) 0%, transparent 60%);
+            animation: bgFloat 25s ease-in-out infinite;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        @keyframes bgFloat {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            33% { transform: translate(1%, -2%) scale(1.05); }
+            66% { transform: translate(-1%, 2%) scale(0.95); }
+        }
+
+        .toast-center {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0);
+            background: linear-gradient(135deg, #1a1f2e, #2a3042);
+            color: var(--accent-gold);
+            padding: 25px 35px;
+            border-radius: var(--radius-lg);
+            font-weight: 800;
+            font-size: 1.2rem;
+            z-index: 9999;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.8), 0 0 40px rgba(255, 215, 0, 0.3);
+            border: 2px solid var(--accent-gold);
+            text-align: center;
+            animation: toastIn 0.5s ease-out forwards;
+            pointer-events: none;
+        }
+
+        @keyframes toastIn {
+            0% { transform: translate(-50%, -50%) scale(0); opacity: 0; }
+            50% { transform: translate(-50%, -50%) scale(1.1); opacity: 1; }
+            100% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+        }
+
+        .toast-center.hide {
+            animation: toastOut 0.5s ease-in forwards;
+        }
+
+        @keyframes toastOut {
+            0% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+            100% { transform: translate(-50%, -50%) scale(0); opacity: 0; }
+        }
+
+        .app-container {
+            max-width: 1100px;
+            width: 100%;
+            background: rgba(15, 18, 28, 0.95);
+            backdrop-filter: blur(25px);
+            border-radius: var(--radius-xl);
+            padding: 35px;
+            box-shadow: var(--shadow-lg), inset 0 1px 3px rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            position: relative;
+            z-index: 1;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-bottom: 35px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-weight: 900;
+            font-size: 2rem;
+            background: var(--gradient-gold);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: -0.5px;
+        }
+
+        .logo-icon {
+            width: 55px;
+            height: 55px;
+            background: var(--gradient-gold);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 10px 30px rgba(245, 179, 66, 0.4);
+            -webkit-text-fill-color: initial;
+            animation: logoGlow 2s ease-in-out infinite;
+        }
+
+        @keyframes logoGlow {
+            0%, 100% { box-shadow: 0 10px 30px rgba(245, 179, 66, 0.4); }
+            50% { box-shadow: 0 15px 40px rgba(245, 179, 66, 0.6); }
+        }
+
+        .user-box {
+            background: var(--bg-card);
+            border-radius: 50px;
+            padding: 12px 24px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            box-shadow: var(--shadow-md);
+            border: var(--border-subtle);
+            backdrop-filter: blur(10px);
+        }
+
+        .user-box .avatar {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: var(--gradient-purple);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            box-shadow: 0 4px 15px rgba(167, 139, 250, 0.4);
+        }
+
+        .user-box .user-info {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+
+        .user-box .user-email {
+            color: var(--text-secondary);
+            font-weight: 600;
+            font-size: 0.85rem;
+            max-width: 160px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .user-box .user-points {
+            color: var(--accent-gold);
+            font-weight: 800;
+            font-size: 1.1rem;
+        }
+
+        button {
+            background: var(--bg-card);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--text-primary);
+            font-weight: 600;
+            font-family: 'Be Vietnam Pro', sans-serif;
+            padding: 12px 22px;
+            border-radius: 40px;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: var(--shadow-sm);
+            font-size: 0.9rem;
+            letter-spacing: 0.3px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        button::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(255,255,255,0.15), transparent);
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        button:hover {
+            background: var(--bg-card-hover);
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+        }
+
+        button:hover::after {
+            opacity: 1;
+        }
+
+        button:active {
+            transform: translateY(0);
+            box-shadow: var(--shadow-sm);
+        }
+
+        button.primary {
+            background: var(--gradient-gold);
+            color: #1a1e2b;
+            border: none;
+            font-weight: 700;
+        }
+
+        button.danger {
+            background: var(--gradient-red);
+            color: white;
+            border: none;
+        }
+
+        button.success {
+            background: var(--gradient-green);
+            color: #1a1e2b;
+            border: none;
+            font-weight: 700;
+        }
+
+        button.purple {
+            background: var(--gradient-purple);
+            color: white;
+            border: none;
+            font-weight: 700;
+        }
+
+        .card-panel {
+            background: var(--bg-card);
+            border-radius: var(--radius-lg);
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: var(--shadow-md);
+            border: var(--border-subtle);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card-panel::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--gradient-gold);
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .card-panel:hover::before {
+            opacity: 1;
+        }
+
+        .card-panel:hover {
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+            transform: translateY(-2px);
+        }
+
+        .card-title {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .card-title .emoji {
+            font-size: 1.6rem;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        @media (max-width: 768px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+            .app-container {
+                padding: 20px;
+            }
+            .logo {
+                font-size: 1.5rem;
+            }
+        }
+
+        .auth-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .auth-form input, .code-input, .card-input {
+            background: var(--bg-primary);
+            border: 2px solid rgba(255, 255, 255, 0.08);
+            border-radius: var(--radius-sm);
+            padding: 14px 18px;
+            color: var(--text-primary);
+            font-size: 0.95rem;
+            font-family: 'Be Vietnam Pro', sans-serif;
+            outline: none;
+            transition: var(--transition);
+            font-weight: 500;
+        }
+
+        .auth-form input:focus, .code-input:focus, .card-input:focus {
+            border-color: var(--accent-gold);
+            box-shadow: 0 0 0 4px rgba(255, 217, 102, 0.15);
+        }
+
+        .auth-form input::placeholder, .code-input::placeholder, .card-input::placeholder {
+            color: var(--text-muted);
+        }
+
+        .auth-actions {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .package-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .package-item {
+            background: var(--bg-primary);
+            border-radius: var(--radius-md);
+            padding: 18px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            border-left: 4px solid var(--accent-gold);
+            transition: var(--transition);
+            cursor: pointer;
+            position: relative;
+        }
+
+        .package-item:hover {
+            background: var(--bg-card-hover);
+            border-left-color: var(--accent-gold-light);
+            transform: translateX(5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .package-item .package-name {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 4px;
+        }
+
+        .package-item .package-label {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .package-points {
+            font-size: 1rem;
+            background: rgba(255, 217, 102, 0.1);
+            padding: 8px 16px;
+            border-radius: 30px;
+            color: var(--accent-gold);
+            font-weight: 700;
+            border: 1px solid rgba(255, 217, 102, 0.2);
+        }
+
+        .redemption-area {
+            background: var(--bg-primary);
+            border-radius: var(--radius-md);
+            padding: 20px;
+        }
+
+        .balance-display {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--accent-gold);
+            background: var(--bg-primary);
+            display: inline-block;
+            padding: 8px 24px;
+            border-radius: var(--radius-sm);
+            margin: 12px 0;
+            border: 1px solid rgba(255, 217, 102, 0.15);
+        }
+
+        .contact-note {
+            background: var(--gradient-gold);
+            color: #1a1e2b;
+            padding: 14px 20px;
+            border-radius: var(--radius-sm);
+            font-weight: 700;
+            margin-top: 16px;
+            text-align: center;
+            box-shadow: 0 8px 24px rgba(245, 179, 66, 0.3);
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+        }
+
+        hr {
+            border: 0.5px solid rgba(255, 255, 255, 0.06);
+            margin: 20px 0;
+        }
+
+        .small-label {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            margin-bottom: 6px;
+        }
+
+        .error-message {
+            color: var(--accent-red);
+            font-size: 0.9rem;
+            margin-top: 10px;
+            font-weight: 600;
+        }
+
+        .success-message {
+            color: var(--accent-green);
+            font-size: 0.9rem;
+            margin-top: 10px;
+            font-weight: 600;
+        }
+
+        .code-input-group {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            align-items: center;
+            margin: 12px 0;
+        }
+
+        .code-input {
+            flex: 1;
+            min-width: 150px;
+        }
+
+        .redeem-code-btn {
+            background: var(--gradient-purple);
+            color: white;
+            border: none;
+            font-weight: 700;
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .status-badge.online {
+            background: rgba(52, 211, 153, 0.15);
+            color: var(--accent-green);
+        }
+
+        .status-badge.offline {
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--text-muted);
+        }
+
+        .footer-stats {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .timer-display-large {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            background: var(--bg-primary);
+            padding: 10px 20px;
+            border-radius: var(--radius-sm);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            min-width: 120px;
+            text-align: center;
+        }
+
+        .card-options {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin: 15px 0;
+        }
+
+        @media (max-width: 500px) {
+            .card-options {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .card-option {
+            background: var(--bg-primary);
+            border: 2px solid rgba(255, 255, 255, 0.08);
+            border-radius: var(--radius-md);
+            padding: 20px;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+        }
+
+        .card-option:hover {
+            border-color: var(--accent-gold);
+            background: var(--bg-card-hover);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .card-option.selected {
+            border-color: var(--accent-gold);
+            background: rgba(255, 215, 0, 0.05);
+            box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.2);
+        }
+
+        .card-option .card-option-icon {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .card-option .card-option-name {
+            font-weight: 700;
+            color: var(--text-primary);
+            font-size: 1.1rem;
+        }
+
+        .card-option .card-option-price {
+            color: var(--accent-gold);
+            font-weight: 800;
+            font-size: 1.2rem;
+            margin-top: 5px;
+        }
+
+        .scratch-card-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            padding: 20px 0;
+        }
+
+        .scratch-card {
+            width: 250px;
+            height: 150px;
+            background: var(--gradient-gold);
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+            transition: var(--transition);
+            border: 3px solid var(--accent-gold-light);
+        }
+
+        .scratch-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7);
+        }
+
+        .scratch-card-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .scratch-card-icon {
+            font-size: 3rem;
+            animation: bounce 1.5s ease-in-out infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .scratch-card-text {
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: #1a1e2b;
+        }
+
+        .scratch-card-prize {
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: #1a1e2b;
+            animation: prizeReveal 0.5s ease-out;
+        }
+
+        @keyframes prizeReveal {
+            0% { transform: scale(0); opacity: 0; }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        .scratch-card-result {
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: var(--accent-gold);
+            min-height: 30px;
+            text-align: center;
+        }
+
+        .admin-panel {
+            display: none;
+            background: var(--bg-card);
+            border-radius: var(--radius-lg);
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: var(--shadow-md);
+            border: 2px solid var(--accent-gold);
+        }
+
+        .admin-panel.show {
+            display: block;
+        }
+
+        .admin-title {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--accent-gold);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .admin-user-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin: 15px 0;
+            max-height: 300px;
+            overflow-y: auto;
+        }
+
+        .admin-user-item {
+            background: var(--bg-primary);
+            border-radius: var(--radius-sm);
+            padding: 12px 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .admin-user-item .user-email {
+            color: var(--text-secondary);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .admin-user-item .user-points {
+            color: var(--accent-gold);
+            font-weight: 800;
+            font-size: 0.9rem;
+        }
+
+        .admin-actions {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .admin-actions button {
+            padding: 8px 14px;
+            font-size: 0.8rem;
+        }
+
+        /* Chess Board Styles */
+        .chess-board {
+            display: grid;
+            grid-template-columns: repeat(8, 1fr);
+            gap: 0;
+            width: 100%;
+            max-width: 400px;
+            margin: 0 auto;
+            border: 3px solid var(--accent-gold);
+            border-radius: var(--radius-sm);
+            overflow: hidden;
+        }
+
+        .chess-square {
+            aspect-ratio: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+            user-select: none;
+        }
+
+        .chess-square.light {
+            background: #f0d9b5;
+        }
+
+        .chess-square.dark {
+            background: #b58863;
+        }
+
+        .chess-square.selected {
+            outline: 3px solid var(--accent-gold);
+            outline-offset: -3px;
+            z-index: 2;
+        }
+
+        .chess-square.valid-move::after {
+            content: '';
+            position: absolute;
+            width: 30%;
+            height: 30%;
+            background: rgba(0, 255, 0, 0.4);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .chess-square .piece {
+            font-size: 2.2rem;
+            line-height: 1;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .chess-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 12px 0;
+            padding: 12px;
+            background: var(--bg-primary);
+            border-radius: var(--radius-sm);
+        }
+
+        .chess-info .turn {
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .chess-info .turn.white {
+            color: var(--text-primary);
+        }
+
+        .chess-info .turn.black {
+            color: var(--text-muted);
+        }
+
+        .daily-reward-timer {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--accent-gold);
+            text-align: center;
+            padding: 10px;
+            background: var(--bg-primary);
+            border-radius: var(--radius-sm);
+            margin: 10px 0;
+        }
+
+        .daily-limits {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 10px 0;
+        }
+
+        .daily-limit-item {
+            background: var(--bg-primary);
+            padding: 10px 16px;
+            border-radius: var(--radius-sm);
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .daily-limit-item .limit-label {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        .daily-limit-item .limit-value {
+            font-weight: 800;
+            font-size: 1.2rem;
+            color: var(--accent-gold);
+        }
+
+        .chess-controls {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 12px;
+        }
+
+        .game-status {
+            text-align: center;
+            font-weight: 700;
+            font-size: 1.1rem;
+            padding: 10px;
+            border-radius: var(--radius-sm);
+            margin-top: 10px;
+        }
+
+        .game-status.win {
+            background: rgba(52, 211, 153, 0.2);
+            color: var(--accent-green);
+        }
+
+        .game-status.lose {
+            background: rgba(248, 113, 113, 0.2);
+            color: var(--accent-red);
+        }
+
+        .game-status.draw {
+            background: rgba(251, 146, 60, 0.2);
+            color: var(--accent-orange);
+        }
+    </style>
+</head>
+<body>
+
+<div class="app-container" id="appContainer">
+    <!-- HEADER -->
+    <div class="header">
+        <div class="logo">
+            <div class="logo-icon">⚡</div>
+            DEAD RAILS CÀY THUÊ
+        </div>
+        <div class="user-box" id="userBox">
+            <div class="avatar">👤</div>
+            <div class="user-info">
+                <span class="user-email" id="userEmailDisplay">Chưa đăng nhập</span>
+                <span class="user-points" id="userPointsDisplay">⭐ 0 điểm</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ADMIN PANEL -->
+    <div class="admin-panel" id="adminPanel">
+        <div class="admin-title">
+            <span>👑</span> Admin Panel
+        </div>
+        <div class="small-label">📊 Quản lý người dùng</div>
+        <div class="admin-user-list" id="adminUserList"></div>
+    </div>
+
+    <!-- PHẦN ĐĂNG KÝ / ĐĂNG NHẬP -->
+    <div class="card-panel" id="authPanel">
+        <div class="card-title">
+            <span class="emoji">🔐</span> Đăng ký / Đăng nhập
+        </div>
+        <div class="auth-form">
+            <input type="email" id="emailInput" placeholder="📧 Nhập email của bạn" autocomplete="email">
+            <input type="password" id="passwordInput" placeholder="🔒 Mật khẩu tự đặt" autocomplete="new-password">
+            <div class="auth-actions">
+                <button id="registerBtn" class="success">📝 Đăng ký</button>
+                <button id="loginBtn" class="primary">🔑 Đăng nhập</button>
+                <button id="logoutBtn" class="danger">🚪 Đăng xuất</button>
+            </div>
+        </div>
+        <div id="authMessage" style="margin-top: 14px; font-size: 0.95rem;"></div>
+    </div>
+
+    <div class="grid-2">
+        <!-- CỘT TRÁI -->
+        <div>
+            <!-- ĐIỂM THƯỞNG HÀNG NGÀY -->
+            <div class="card-panel">
+                <div class="card-title">
+                    <span class="emoji">🎁</span> Điểm thưởng hàng ngày
+                </div>
+                <div class="daily-reward-timer" id="dailyRewardTimer">⏰ 12:00:00</div>
+                <div style="text-align: center; margin: 10px 0;">
+                    <button id="claimDailyBtn" class="primary" style="font-size: 1.1rem; padding: 12px 30px;">🎁 Nhận 5 điểm</button>
+                </div>
+                <div class="small-label" style="text-align: center;">💡 Mỗi ngày lúc 12h trưa nhận 5 điểm miễn phí</div>
+            </div>
+
+            <!-- BÓC THĂM TRÚNG THƯỞNG -->
+            <div class="card-panel">
+                <div class="card-title">
+                    <span class="emoji">🎫</span> Bóc thăm trúng thưởng
+                </div>
+                <div class="scratch-card-container">
+                    <div class="scratch-card" id="scratchCard">
+                        <div class="scratch-card-content" id="scratchCardContent">
+                            <div class="scratch-card-icon" id="scratchCardIcon">🎁</div>
+                            <div class="scratch-card-text" id="scratchCardText">Bóc thăm ngay!</div>
+                        </div>
+                    </div>
+                    <div class="scratch-card-result" id="scratchCardResult">🎯 Bóc thăm để nhận thưởng!</div>
+                    <button id="scratchBtn" class="primary" style="font-size: 1.1rem; padding: 15px 35px;">🎫 Bóc thăm (5 điểm)</button>
+                    <div class="small-label">💰 Phần thưởng: 1000, 2000, 3000 Bonds | 🎯 Jackpot: 6000 Bonds</div>
+                </div>
+            </div>
+
+            <!-- GÓI BONDS -->
+            <div class="card-panel">
+                <div class="card-title">
+                    <span class="emoji">💎</span> Gói Bonds – Cày Thuê
+                </div>
+                <div class="package-list" id="packageList">
+                    <div class="package-item">
+                        <div>
+                            <div class="package-name">💠 1000 Bonds</div>
+                            <div class="package-label">Gói 1 – Cần 2 điểm</div>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <span class="package-points">-2 điểm</span>
+                            <button class="buy-package primary" data-bonds="1000" data-points="2">Mua</button>
+                        </div>
+                    </div>
+                    <div class="package-item">
+                        <div>
+                            <div class="package-name">💠 2000 Bonds</div>
+                            <div class="package-label">Gói 2 – Cần 4 điểm</div>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <span class="package-points">-4 điểm</span>
+                            <button class="buy-package primary" data-bonds="2000" data-points="4">Mua</button>
+                        </div>
+                    </div>
+                    <div class="package-item">
+                        <div>
+                            <div class="package-name">💠 3000 Bonds</div>
+                            <div class="package-label">Gói 3 – Cần 6 điểm</div>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <span class="package-points">-6 điểm</span>
+                            <button class="buy-package primary" data-bonds="3000" data-points="6">Mua</button>
+                        </div>
+                    </div>
+                    <div class="package-item">
+                        <div>
+                            <div class="package-name">💠 4000 Bonds</div>
+                            <div class="package-label">Gói 4 – Cần 8 điểm</div>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <span class="package-points">-8 điểm</span>
+                            <button class="buy-package primary" data-bonds="4000" data-points="8">Mua</button>
+                        </div>
+                    </div>
+                </div>
+                <div id="specialMessage" class="contact-note" style="display: none;">📢 Liên hệ kênh TikTok @albedotaisaombotao để nhận Bonds!</div>
+            </div>
+
+            <!-- HỆ THỐNG NẠP THẺ -->
+            <div class="card-panel">
+                <div class="card-title">
+                    <span class="emoji">💳</span> Hệ thống nạp thẻ
+                </div>
+                <div class="redemption-area">
+                    <div class="small-label">🎮 Chọn loại thẻ:</div>
+                    <div class="card-options">
+                        <div class="card-option selected" id="zingCardOption" onclick="selectCardType('zing')">
+                            <div class="card-option-icon">🎮</div>
+                            <div class="card-option-name">Thẻ Zing</div>
+                            <div class="card-option-price">20k = 200 điểm</div>
+                        </div>
+                        <div class="card-option" id="garenaCardOption" onclick="selectCardType('garena')">
+                            <div class="card-option-icon">⚔️</div>
+                            <div class="card-option-name">Thẻ Garena</div>
+                            <div class="card-option-price">20k = 200 điểm</div>
+                        </div>
+                    </div>
+                    <div class="code-input-group">
+                        <input type="text" id="cardCodeInput" class="card-input" placeholder="Nhập mã thẻ..." style="flex: 2;">
+                        <input type="text" id="cardSerialInput" class="card-input" placeholder="Số serial..." style="flex: 2;">
+                        <button id="rechargeBtn" class="primary">💳 Nạp thẻ</button>
+                    </div>
+                    <div class="small-label" style="margin-top: 8px;">💡 Thẻ 20k = 200 điểm | Mã admin = 20 điểm</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CỘT PHẢI -->
+        <div>
+            <!-- QUY ĐỔI ĐIỂM -->
+            <div class="card-panel">
+                <div class="card-title">
+                    <span class="emoji">🔄</span> Quy đổi điểm
+                </div>
+                <div class="redemption-area">
+                    <div class="code-input-group">
+                        <label style="color: var(--text-secondary); font-weight: 600;">Điểm muốn đổi:</label>
+                        <input type="number" id="redeemPointsInput" min="1" value="1" class="code-input" style="width: 80px;">
+                        <button id="redeemBtn" class="primary">Đổi sang Bonds</button>
+                    </div>
+                    <div class="small-label">💡 Quy ước: 1 điểm = 500 Bonds</div>
+                </div>
+            </div>
+
+            <!-- NHẬP MÃ CODE -->
+            <div class="card-panel">
+                <div class="card-title">
+                    <span class="emoji">🎁</span> Nhập mã code
+                </div>
+                <div class="code-input-group">
+                    <input type="text" id="codeInput" class="code-input" placeholder="Nhập mã code...">
+                    <button id="redeemCodeBtn" class="redeem-code-btn">🎁 Nhận thưởng</button>
+                </div>
+                <div class="small-label" style="margin-top: 8px;">🎯 Mã tham khảo: <strong>quatanthu</strong> (+2 điểm), <strong>newbie</strong> (+4 điểm)</div>
+            </div>
+
+            <!-- ĐIỂM ONLINE -->
+            <div class="card-panel">
+                <div class="card-title">
+                    <span class="emoji">⏱️</span> Điểm online
+                </div>
+                <div class="timer-display-large" id="timerDisplay">0 phút 0s</div>
+                <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px;">
+                    <button id="startTimerBtn" class="success">▶️ Bắt đầu</button>
+                    <button id="stopTimerBtn" class="danger">⏹️ Dừng</button>
+                    <button id="resetTimerBtn">🔄 Reset</button>
+                </div>
+                <div class="daily-limits">
+                    <div class="daily-limit-item">
+                        <div class="limit-label">📊 Điểm hôm nay</div>
+                        <div class="limit-value" id="todayOnlinePoints">0 / 20</div>
+                    </div>
+                    <div class="daily-limit-item">
+                        <div class="limit-label">⏱️ Phiên này</div>
+                        <div class="limit-value" id="sessionPoints">0</div>
+                    </div>
+                </div>
+                <div class="small-label" style="margin-top: 12px;">📈 1 phút online = 1 điểm (tối đa 20 điểm/ngày)</div>
+            </div>
+
+            <!-- CHƠI CỜ VUA -->
+            <div class="card-panel">
+                <div class="card-title">
+                    <span class="emoji">♟️</span> Chơi cờ vua với Bot
+                </div>
+                <div class="chess-board" id="chessBoard"></div>
+                <div class="chess-info">
+                    <div class="turn white" id="turnDisplay">⚪ Lượt: Trắng</div>
+                    <div>
+                        <span style="color: var(--text-muted);">🏆 Điểm cờ vua:</span>
+                        <span style="color: var(--accent-gold); font-weight: 800;" id="chessPoints">0 / 15</span>
+                    </div>
+                </div>
+                <div class="game-status" id="gameStatus">🎯 Chơi cờ vua với bot, thắng +5 điểm!</div>
+                <div class="chess-controls">
+                    <button id="resetChessBtn" class="danger">🔄 Chơi lại</button>
+                    <button id="undoChessBtn">↩️ Undo</button>
+                </div>
+                <div class="small-label" style="text-align: center; margin-top: 10px;">💡 Thắng: +5 điểm | Thua: không mất điểm | Giới hạn 15 điểm/ngày</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER STATS -->
+    <div class="card-panel">
+        <div class="footer-stats">
+            <div>
+                <span style="color: var(--text-muted);">💰 Tổng điểm hiện tại:</span>
+                <span id="totalPointsBig" style="font-size: 2rem; font-weight: 800; color: var(--accent-gold); margin-left: 10px;">0</span>
+            </div>
+            <div style="display: flex; gap: 10px;">
+                <button id="saveDataBtn" class="success">💾 Lưu dữ liệu</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    (function() {
+        // ---------- CẤU HÌNH ----------
+        const SPECIAL_EMAIL = "phuongyenyen174@gmail.com";
+        const SPECIAL_POINTS = 999999999999999;
+        const VALID_CODES = {
+            'quatanthu': 2,
+            'newbie': 4
+        };
+
+        const ADMIN_CARDS = {
+            'adminmaidinh': 20,
+            'emchua18': 20
+        };
+
+        const VALID_CARDS = [
+            { code: 'ZING123456', serial: 'ZING123456789', points: 200 },
+            { code: 'ZING654321', serial: 'ZING987654321', points: 200 },
+            { code: 'GARENA123456', serial: 'GARENA123456789', points: 200 },
+            { code: 'GARENA654321', serial: 'GARENA987654321', points: 200 },
+            { code: 'TEST20K', serial: 'TEST123456', points: 200 }
+        ];
+
+        const SCRATCH_PRIZES = [1000, 2000, 3000, 6000];
+        const SCRATCH_COST = 5;
+
+        // Giới hạn
+        const DAILY_ONLINE_LIMIT = 20;
+        const DAILY_CHESS_LIMIT = 15;
+        const DAILY_BONUS = 5;
+
+        let selectedCardType = 'zing';
+        let isScratching = false;
+
+        // ---------- CHESS ----------
+        let board = [];
+        let turn = 'white';
+        let selected = null;
+        let validMoves = [];
+        let moveHistory = [];
+        let gameOver = false;
+        let chessPointsToday = 0;
+        let lastChessClaimDate = '';
+
+        // ---------- HÀM TOAST ----------
+        function showCenterToast(message) {
+            const existingToast = document.querySelector('.toast-center');
+            if (existingToast) {
+                existingToast.remove();
+            }
+            
+            const toast = document.createElement('div');
+            toast.className = 'toast-center';
+            toast.innerHTML = message;
+            document.body.appendChild(toast);
+            
+            setTimeout(() => {
+                toast.classList.add('hide');
+                setTimeout(() => {
+                    toast.remove();
+                }, 500);
+            }, 5000);
+        }
+
+        // ---------- USER ----------
+        function loadUsers() {
+            const users = localStorage.getItem('deadrails_users');
+            return users ? JSON.parse(users) : {};
+        }
+
+        function saveUsers(users) {
+            localStorage.setItem('deadrails_users', JSON.stringify(users));
+        }
+
+        function loadCurrentUserEmail() {
+            return localStorage.getItem('deadrails_current_email');
+        }
+
+        function saveCurrentUserEmail(email) {
+            if (email) {
+                localStorage.setItem('deadrails_current_email', email);
+            } else {
+                localStorage.removeItem('deadrails_current_email');
+            }
+        }
+
+        let users = loadUsers();
+        let currentUserEmail = loadCurrentUserEmail() || null;
+
+        // ---------- DAILY TRACKER ----------
+        function getDailyTracker(email) {
+            if (!users[email]) return null;
+            if (!users[email].daily) {
+                users[email].daily = {
+                    onlinePoints: 0,
+                    chessPoints: 0,
+                    lastClaimDate: '',
+                    bonusClaimed: false
+                };
+            }
+            const today = new Date().toDateString();
+            if (users[email].daily.lastClaimDate !== today) {
+                users[email].daily.onlinePoints = 0;
+                users[email].daily.chessPoints = 0;
+                users[email].daily.bonusClaimed = false;
+                users[email].daily.lastClaimDate = today;
+                saveUsers(users);
+            }
+            return users[email].daily;
+        }
+
+        // ---------- RENDER ----------
+        function renderUserStatus() {
+            if (currentUserEmail && users[currentUserEmail]) {
+                const user = users[currentUserEmail];
+                userEmailDisplay.textContent = currentUserEmail;
+                userPointsDisplay.textContent = `⭐ ${user.points} điểm`;
+                totalPointsBig.textContent = user.points;
+                updateDailyUI();
+            } else {
+                userEmailDisplay.textContent = 'Chưa đăng nhập';
+                userPointsDisplay.textContent = '⭐ 0 điểm';
+                totalPointsBig.textContent = '0';
+            }
+            sessionPointsSpan.textContent = sessionPoints;
+            updateTimerDisplay();
+            toggleAdminPanel();
+            updateChessUI();
+        }
+
+        function updateDailyUI() {
+            if (currentUserEmail && users[currentUserEmail]) {
+                const daily = getDailyTracker(currentUserEmail);
+                if (daily) {
+                    document.getElementById('todayOnlinePoints').textContent = `${daily.onlinePoints} / ${DAILY_ONLINE_LIMIT}`;
+                    document.getElementById('chessPoints').textContent = `${daily.chessPoints} / ${DAILY_CHESS_LIMIT}`;
+                }
+            }
+        }
+
+        // ---------- ADMIN ----------
+        function toggleAdminPanel() {
+            if (currentUserEmail === SPECIAL_EMAIL) {
+                adminPanel.classList.add('show');
+                renderAdminUserList();
+            } else {
+                adminPanel.classList.remove('show');
+            }
+        }
+
+        function renderAdminUserList() {
+            adminUserList.innerHTML = '';
+            Object.keys(users).forEach(email => {
+                const user = users[email];
+                const userItem = document.createElement('div');
+                userItem.className = 'admin-user-item';
+                userItem.innerHTML = `
+                    <span class="user-email">${email} ${email === SPECIAL_EMAIL ? '👑' : ''}</span>
+                    <span class="user-points">⭐ ${user.points} điểm</span>
+                    <div class="admin-actions">
+                        <button class="primary" onclick="adminAddPoints('${email}', 100)">+100</button>
+                        <button class="success" onclick="adminAddPoints('${email}', 1000)">+1000</button>
+                        <button class="danger" onclick="adminResetPoints('${email}')">Reset</button>
+                    </div>
+                `;
+                adminUserList.appendChild(userItem);
+            });
+        }
+
+        window.adminAddPoints = function(email, points) {
+            if (currentUserEmail !== SPECIAL_EMAIL) return;
+            if (users[email]) {
+                users[email].points += points;
+                saveUsers(users);
+                renderAdminUserList();
+                if (email === currentUserEmail) renderUserStatus();
+                showMessage(`✅ Đã thêm ${points} điểm cho ${email}`, 'success');
+            }
+        };
+
+        window.adminResetPoints = function(email) {
+            if (currentUserEmail !== SPECIAL_EMAIL) return;
+            if (users[email]) {
+                if (email === SPECIAL_EMAIL) {
+                    users[email].points = SPECIAL_POINTS;
+                } else {
+                    users[email].points = 0;
+                }
+                saveUsers(users);
+                renderAdminUserList();
+                if (email === currentUserEmail) renderUserStatus();
+                showMessage(`✅ Đã reset điểm cho ${email}`, 'success');
+            }
+        };
+
+        window.selectCardType = function(type) {
+            selectedCardType = type;
+            document.getElementById('zingCardOption').classList.remove('selected');
+            document.getElementById('garenaCardOption').classList.remove('selected');
+            if (type === 'zing') {
+                document.getElementById('zingCardOption').classList.add('selected');
+            } else {
+                document.getElementById('garenaCardOption').classList.add('selected');
+            }
+        };
+
+        // ---------- TIMER ----------
+        let timerInterval = null;
+        let secondsOnline = 0;
+        let sessionPoints = 0;
+        let timerRunning = false;
+        const timerDisplay = document.getElementById('timerDisplay');
+        const sessionPointsSpan = document.getElementById('sessionPoints');
+
+        function updateTimerDisplay() {
+            const minutes = Math.floor(secondsOnline / 60);
+            const secs = secondsOnline % 60;
+            timerDisplay.textContent = `${minutes} phút ${secs}s`;
+        }
+
+        // ---------- MESSAGE ----------
+        function showMessage(message, type) {
+            authMessage.textContent = message;
+            authMessage.className = type === 'error' ? 'error-message' : 'success-message';
+        }
+
+        // ---------- DAILY REWARD ----------
+        function getTimeUntilNoon() {
+            const now = new Date();
+            const noon = new Date(now);
+            noon.setHours(12, 0, 0, 0);
+            if (now >= noon) {
+                noon.setDate(noon.getDate() + 1);
+            }
+            return noon - now;
+        }
+
+        function updateDailyRewardTimer() {
+            const remaining = getTimeUntilNoon();
+            const hours = Math.floor(remaining / (1000 * 60 * 60));
+            const minutes = Math.floor((remaining % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((remaining % (1000 * 60)) / 1000);
+            document.getElementById('dailyRewardTimer').textContent = 
+                `⏰ ${String(hours).padStart(2, '0')}:${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
+        }
+
+        function claimDailyBonus() {
+            if (!currentUserEmail || !users[currentUserEmail]) {
+                showMessage('🔒 Vui lòng đăng nhập để nhận thưởng.', 'error');
+                return;
+            }
+            
+            const daily = getDailyTracker(currentUserEmail);
+            if (!daily) return;
+            
+            const now = new Date();
+            const noon = new Date(now);
+            noon.setHours(12, 0, 0, 0);
+            
+            if (now < noon) {
+                showMessage('⏰ Chưa đến 12h trưa! Quay lại sau.', 'error');
+                return;
+            }
+            
+            if (daily.bonusClaimed) {
+                showMessage('🎁 Bạn đã nhận thưởng hôm nay rồi! Quay lại vào ngày mai.', 'error');
+                return;
+            }
+            
+            users[currentUserEmail].points += DAILY_BONUS;
+            daily.bonusClaimed = true;
+            saveUsers(users);
+            renderUserStatus();
+            showMessage(`🎁 Nhận ${DAILY_BONUS} điểm thưởng hàng ngày!`, 'success');
+            showCenterToast(`🎁 +${DAILY_BONUS} điểm thưởng hàng ngày!`);
+        }
+
+        // ---------- SCRATCH ----------
+        function handleScratch() {
+            if (!currentUserEmail || !users[currentUserEmail]) {
+                showMessage('🔒 Vui lòng đăng nhập để bóc thăm.', 'error');
+                return;
+            }
+
+            const user = users[currentUserEmail];
+            if (user.points < SCRATCH_COST) {
+                showMessage(`❌ Bạn cần ${SCRATCH_COST} điểm để bóc thăm. Hiện có: ${user.points} điểm.`, 'error');
+                return;
+            }
+
+            if (isScratching) {
+                showMessage('⏳ Đang bóc thăm, vui lòng đợi...', 'error');
+                return;
+            }
+
+            user.points -= SCRATCH_COST;
+            saveUsers(users);
+            renderUserStatus();
+
+            isScratching = true;
+            scratchCardResult.textContent = '🎁 Đang bóc thăm...';
+            
+            const randomIndex = Math.floor(Math.random() * SCRATCH_PRIZES.length);
+            const prize = SCRATCH_PRIZES[randomIndex];
+            
+            scratchCardIcon.textContent = '🎁';
+            scratchCardText.textContent = 'Đang bóc...';
+            
+            setTimeout(() => {
+                scratchCardIcon.textContent = '🎉';
+                scratchCardText.textContent = `${prize} Bonds`;
+                scratchCardText.className = 'scratch-card-prize';
+                
+                user.bonds = (user.bonds || 0) + prize;
+                saveUsers(users);
+                renderUserStatus();
+                
+                scratchCardResult.textContent = `🎉 Chúc mừng! Bạn trúng ${prize} Bonds!`;
+                
+                showCenterToast(`📢 Liên hệ ngay TikTok <strong>@albedotaisaombotao</strong> để nhận phần thưởng!`);
+                
+                isScratching = false;
+                
+                setTimeout(() => {
+                    scratchCardIcon.textContent = '🎁';
+                    scratchCardText.textContent = 'Bóc thăm ngay!';
+                    scratchCardText.className = 'scratch-card-text';
+                }, 3000);
+            }, 1500);
+        }
+
+        // ---------- PACKAGE ----------
+        function handlePurchase(bonds, points) {
+            if (!currentUserEmail || !users[currentUserEmail]) {
+                showMessage('🔒 Vui lòng đăng nhập trước khi mua gói.', 'error');
+                return;
+            }
+
+            const user = users[currentUserEmail];
+            const isSpecial = (currentUserEmail.toLowerCase() === SPECIAL_EMAIL);
+            
+            if (!isSpecial && user.points < points) {
+                showMessage(`❌ Không đủ điểm! Bạn cần ${points} điểm để mua gói này.`, 'error');
+                return;
+            }
+
+            user.points -= points;
+            if (user.points < 0) user.points = 0;
+            user.bonds = (user.bonds || 0) + parseInt(bonds);
+            
+            saveUsers(users);
+            renderUserStatus();
+            
+            showCenterToast(`📢 Liên hệ ngay TikTok <strong>@albedotaisaombotao</strong> để nhận phần thưởng!`);
+            
+            showMessage(`✅ Đã mua ${bonds} Bonds, trừ ${points} điểm.`, 'success');
+        }
+
+        // ---------- CODE ----------
+        function handleRedeemCode() {
+            if (!currentUserEmail || !users[currentUserEmail]) {
+                showMessage('🔒 Vui lòng đăng nhập để nhập mã code.', 'error');
+                return;
+            }
+
+            const code = codeInput.value.trim().toLowerCase();
+            if (!code) {
+                showMessage('❌ Vui lòng nhập mã code.', 'error');
+                return;
+            }
+
+            if (VALID_CODES[code]) {
+                const pointsToAdd = VALID_CODES[code];
+                const user = users[currentUserEmail];
+                
+                if (!user.usedCodes) {
+                    user.usedCodes = [];
+                }
+                if (user.usedCodes.includes(code)) {
+                    showMessage('⚠️ Mã code này bạn đã sử dụng rồi!', 'error');
+                    return;
+                }
+                
+                user.points += pointsToAdd;
+                user.usedCodes.push(code);
+                saveUsers(users);
+                renderUserStatus();
+                showMessage(`🎉 Chúc mừng! Bạn nhận được ${pointsToAdd} điểm từ mã "${code}"!`, 'success');
+                codeInput.value = '';
+            } else {
+                showMessage('❌ Mã code không hợp lệ!', 'error');
+            }
+        }
+
+        // ---------- RECHARGE ----------
+        function handleRecharge() {
+            if (!currentUserEmail || !users[currentUserEmail]) {
+                showMessage('🔒 Vui lòng đăng nhập để nạp thẻ.', 'error');
+                return;
+            }
+
+            const cardCode = cardCodeInput.value.trim();
+            const cardSerial = cardSerialInput.value.trim();
+
+            if (!cardCode) {
+                showMessage('❌ Vui lòng nhập mã thẻ.', 'error');
+                return;
+            }
+
+            const user = users[currentUserEmail];
+            if (!user.usedCards) {
+                user.usedCards = [];
+            }
+
+            if (ADMIN_CARDS[cardCode]) {
+                const pointsToAdd = ADMIN_CARDS[cardCode];
+                
+                if (user.usedCards.includes(cardCode)) {
+                    showMessage('⚠️ Mã admin này đã được sử dụng rồi!', 'error');
+                    return;
+                }
+                
+                user.points += pointsToAdd;
+                user.usedCards.push(cardCode);
+                saveUsers(users);
+                renderUserStatus();
+                showMessage(`👑 Mã admin "${cardCode}" hợp lệ! +${pointsToAdd} điểm.`, 'success');
+                
+                cardCodeInput.value = '';
+                cardSerialInput.value = '';
+                return;
+            }
+
+            if (!cardSerial) {
+                showMessage('❌ Vui lòng nhập số serial.', 'error');
+                return;
+            }
+
+            const isValidCard = VALID_CARDS.some(card => 
+                card.code === cardCode && card.serial === cardSerial
+            );
+
+            if (!isValidCard) {
+                showMessage('❌ Mã thẻ hoặc serial không hợp lệ! Vui lòng kiểm tra lại.', 'error');
+                return;
+            }
+
+            const cardKey = `${cardCode}_${cardSerial}`;
+            if (user.usedCards.includes(cardKey)) {
+                showMessage('⚠️ Thẻ này đã được sử dụng rồi!', 'error');
+                return;
+            }
+
+            user.points += 200;
+            user.usedCards.push(cardKey);
+            saveUsers(users);
+            renderUserStatus();
+            
+            const cardTypeName = selectedCardType === 'zing' ? 'Zing' : 'Garena';
+            showMessage(`💳 Nạp thẻ ${cardTypeName} 20k thành công! +200 điểm.`, 'success');
+            
+            cardCodeInput.value = '';
+            cardSerialInput.value = '';
+        }
+
+        // ---------- REDEEM POINTS ----------
+        function handleRedeem() {
+            if (!currentUserEmail || !users[currentUserEmail]) {
+                showMessage('⚠️ Vui lòng đăng nhập để quy đổi.', 'error');
+                return;
+            }
+            let pointsToRedeem = parseInt(redeemPointsInput.value, 10);
+            if (isNaN(pointsToRedeem) || pointsToRedeem <= 0) {
+                showMessage('❌ Số điểm không hợp lệ.', 'error');
+                return;
+            }
+            const user = users[currentUserEmail];
+            if (user.points < pointsToRedeem) {
+                showMessage(`❌ Bạn chỉ có ${user.points} điểm, không đủ.`, 'error');
+                return;
+            }
+            const bondsReceived = pointsToRedeem * 500;
+            user.points -= pointsToRedeem;
+            user.bonds = (user.bonds || 0) + bondsReceived;
+            saveUsers(users);
+            renderUserStatus();
+            
+            showCenterToast(`📢 Liên hệ ngay TikTok <strong>@albedotaisaombotao</strong> để nhận phần thưởng!`);
+            
+            showMessage(`🔄 Đã đổi ${pointsToRedeem} điểm → ${bondsReceived} Bonds.`, 'success');
+        }
+
+        // ---------- AUTH ----------
+        function handleRegister() {
+            const email = emailInput.value.trim().toLowerCase();
+            const password = passwordInput.value.trim();
+
+            if (!email || !password) {
+                showMessage('❌ Vui lòng nhập đầy đủ email và mật khẩu.', 'error');
+                return;
+            }
+            if (!email.includes('@') || !email.includes('.')) {
+                showMessage('❌ Email không hợp lệ.', 'error');
+                return;
+            }
+            if (users[email]) {
+                showMessage('⚠️ Email đã tồn tại, hãy đăng nhập.', 'error');
+                return;
+            }
+            
+            const isSpecialEmail = (email === SPECIAL_EMAIL);
+            
+            users[email] = {
+                email: email,
+                password: password,
+                points: isSpecialEmail ? SPECIAL_POINTS : 0,
+                bonds: 0,
+                usedCodes: [],
+                usedCards: [],
+                daily: {
+                    onlinePoints: 0,
+                    chessPoints: 0,
+                    lastClaimDate: new Date().toDateString(),
+                    bonusClaimed: false
+                }
+            };
+            saveUsers(users);
+            currentUserEmail = email;
+            saveCurrentUserEmail(email);
+            
+            if (isSpecialEmail) {
+                showMessage(`👑 Chào mừng Admin! Bạn có ${SPECIAL_POINTS} điểm.`, 'success');
+            } else {
+                showMessage('✅ Đăng ký thành công! Bạn đã được đăng nhập.', 'success');
+            }
+            
+            renderUserStatus();
+            passwordInput.value = '';
+        }
+
+        function handleLogin() {
+            const email = emailInput.value.trim().toLowerCase();
+            const password = passwordInput.value.trim();
+
+            if (!email || !password) {
+                showMessage('❌ Vui lòng nhập email và mật khẩu.', 'error');
+                return;
+            }
+            
+            const user = users[email];
+            if (!user) {
+                showMessage('❌ Email chưa đăng ký.', 'error');
+                return;
+            }
+            if (user.password !== password) {
+                showMessage('❌ Sai mật khẩu.', 'error');
+                return;
+            }
+            
+            if (email === SPECIAL_EMAIL && user.points !== SPECIAL_POINTS) {
+                user.points = SPECIAL_POINTS;
+                saveUsers(users);
+            }
+            
+            currentUserEmail = email;
+            saveCurrentUserEmail(email);
+            
+            if (email === SPECIAL_EMAIL) {
+                showMessage(`👑 Chào mừng Admin! Bạn có ${SPECIAL_POINTS} điểm.`, 'success');
+            } else {
+                showMessage('✅ Đăng nhập thành công!', 'success');
+            }
+            
+            renderUserStatus();
+        }
+
+        function handleLogout() {
+            currentUserEmail = null;
+            saveCurrentUserEmail(null);
+            showMessage('Đã đăng xuất.', 'success');
+            if (timerRunning) {
+                stopTimer();
+            }
+            renderUserStatus();
+        }
+
+        // ---------- TIMER ----------
+        function startTimer() {
+            if (!currentUserEmail || !users[currentUserEmail]) {
+                showMessage('⚠️ Đăng nhập để kiếm điểm online!', 'error');
+                return;
+            }
+            if (timerRunning) {
+                showMessage('⏱️ Timer đang chạy rồi.', 'error');
+                return;
+            }
+            
+            const daily = getDailyTracker(currentUserEmail);
+            if (daily.onlinePoints >= DAILY_ONLINE_LIMIT) {
+                showMessage(`⏱️ Bạn đã đạt giới hạn ${DAILY_ONLINE_LIMIT} điểm online hôm nay!`, 'error');
+                return;
+            }
+            
+            timerRunning = true;
+            timerInterval = setInterval(() => {
+                secondsOnline++;
+                if (secondsOnline % 60 === 0) {
+                    const daily = getDailyTracker(currentUserEmail);
+                    if (daily.onlinePoints < DAILY_ONLINE_LIMIT) {
+                        daily.onlinePoints += 1;
+                        users[currentUserEmail].points += 1;
+                        sessionPoints += 1;
+                        saveUsers(users);
+                        renderUserStatus();
+                        showMessage(`⏱️ +1 điểm online (${daily.onlinePoints}/${DAILY_ONLINE_LIMIT})`, 'success');
+                    } else {
+                        showMessage(`⏱️ Đã đạt giới hạn ${DAILY_ONLINE_LIMIT} điểm hôm nay!`, 'error');
+                        stopTimer();
+                    }
+                }
+                updateTimerDisplay();
+            }, 1000);
+            showMessage('▶️ Bắt đầu tính giờ online.', 'success');
+        }
+
+        function stopTimer() {
+            if (timerInterval) {
+                clearInterval(timerInterval);
+                timerInterval = null;
+            }
+            timerRunning = false;
+            showMessage('⏹️ Đã dừng timer.', 'success');
+            renderUserStatus();
+        }
+
+        function resetTimer() {
+            stopTimer();
+            secondsOnline = 0;
+            sessionPoints = 0;
+            renderUserStatus();
+            showMessage('🔄 Đã reset phiên online.', 'success');
+        }
+
+        // ---------- CHESS ----------
+        function initChess() {
+            board = [
+                ['r','n','b','q','k','b','n','r'],
+                ['p','p','p','p','p','p','p','p'],
+                ['','','','','','','',''],
+                ['','','','','','','',''],
+                ['','','','','','','',''],
+                ['','','','','','','',''],
+                ['P','P','P','P','P','P','P','P'],
+                ['R','N','B','Q','K','B','N','R']
+            ];
+            turn = 'white';
+            selected = null;
+            validMoves = [];
+            moveHistory = [];
+            gameOver = false;
+            document.getElementById('gameStatus').textContent = '🎯 Chơi cờ vua với bot, thắng +5 điểm!';
+            document.getElementById('gameStatus').className = 'game-status';
+            renderChess();
+            updateChessUI();
+        }
+
+        function renderChess() {
+            const boardEl = document.getElementById('chessBoard');
+            boardEl.innerHTML = '';
+            for (let row = 0; row < 8; row++) {
+                for (let col = 0; col < 8; col++) {
+                    const square = document.createElement('div');
+                    const isLight = (row + col) % 2 === 0;
+                    square.className = `chess-square ${isLight ? 'light' : 'dark'}`;
+                    square.dataset.row = row;
+                    square.dataset.col = col;
+                    
+                    const piece = board[row][col];
+                    if (piece) {
+                        const pieceSpan = document.createElement('span');
+                        pieceSpan.className = 'piece';
+                        pieceSpan.textContent = getPieceSymbol(piece);
+                        square.appendChild(pieceSpan);
+                    }
+                    
+                    if (selected && selected.row === row && selected.col === col) {
+                        square.classList.add('selected');
+                    }
+                    
+                    if (validMoves.some(m => m.row === row && m.col === col)) {
+                        square.classList.add('valid-move');
+                    }
+                    
+                    square.addEventListener('click', () => onSquareClick(row, col));
+                    boardEl.appendChild(square);
+                }
+            }
+        }
+
+        function getPieceSymbol(piece) {
+            const symbols = {
+                'K': '♔', 'Q': '♕', 'R': '♖', 'B': '♗', 'N': '♘', 'P': '♙',
+                'k': '♚', 'q': '♛', 'r': '♜', 'b': '♝', 'n': '♞', 'p': '♟'
+            };
+            return symbols[piece] || piece;
+        }
+
+        function isWhite(piece) {
+            return piece && piece === piece.toUpperCase();
+        }
+
+        function isBlack(piece) {
+            return piece && piece === piece.toLowerCase();
+        }
+
+        function getValidMoves(row, col) {
+            const piece = board[row][col];
+            if (!piece) return [];
+            const moves = [];
+            const color = isWhite(piece) ? 'white' : 'black';
+            const enemy = color === 'white' ? isBlack : isWhite;
+            const friend = color === 'white' ? isWhite : isBlack;
+            const type = piece.toLowerCase();
+
+            const inBounds = (r, c) => r >= 0 && r < 8 && c >= 0 && c < 8;
+            const addMove = (r, c) => {
+                if (inBounds(r, c) && !friend(board[r][c])) {
+                    moves.push({ row: r, col: c });
+                    return !enemy(board[r][c]);
+                }
+                return false;
+            };
+
+            switch(type) {
+                case 'p': {
+                    const dir = color === 'white' ? -1 : 1;
+                    const startRow = color === 'white' ? 6 : 1;
+                    // Di chuyển
+                    if (inBounds(row + dir, col) && !board[row + dir][col]) {
+                        moves.push({ row: row + dir, col: col });
+                        if (row === startRow && !board[row + 2*dir][col]) {
+                            moves.push({ row: row + 2*dir, col: col });
+                        }
+                    }
+                    // Ăn
+                    for (const dc of [-1, 1]) {
+                        if (inBounds(row + dir, col + dc) && enemy(board[row + dir][col + dc])) {
+                            moves.push({ row: row + dir, col: col + dc });
+                        }
+                    }
+                    break;
+                }
+                case 'n': {
+                    for (const [dr, dc] of [[-2,-1],[-2,1],[-1,-2],[-1,2],[1,-2],[1,2],[2,-1],[2,1]]) {
+                        addMove(row + dr, col + dc);
+                    }
+                    break;
+                }
+                case 'b': {
+                    for (const [dr, dc] of [[-1,-1],[-1,1],[1,-1],[1,1]]) {
+                        for (let i = 1; i < 8; i++) {
+                            if (!addMove(row + dr*i, col + dc*i)) break;
+                        }
+                    }
+                    break;
+                }
+                case 'r': {
+                    for (const [dr, dc] of [[-1,0],[1,0],[0,-1],[0,1]]) {
+                        for (let i = 1; i < 8; i++) {
+                            if (!addMove(row + dr*i, col + dc*i)) break;
+                        }
+                    }
+                    break;
+                }
+                case 'q': {
+                    for (const [dr, dc] of [[-1,-1],[-1,0],[-1,1],[0,-1],[0,1],[1,-1],[1,0],[1,1]]) {
+                        for (let i = 1; i < 8; i++) {
+                            if (!addMove(row + dr*i, col + dc*i)) break;
+                        }
+                    }
+                    break;
+                }
+                case 'k': {
+                    for (const [dr, dc] of [[-1,-1],[-1,0],[-1,1],[0,-1],[0,1],[1,-1],[1,0],[1,1]]) {
+                        addMove(row + dr, col + dc);
+                    }
+                    break;
+                }
+            }
+            return moves;
+        }
+
+        function findKing(color) {
+            const king = color === 'white' ? 'K' : 'k';
+            for (let r = 0; r < 8; r++) {
+                for (let c = 0; c < 8; c++) {
+                    if (board[r][c] === king) return { row: r, col: c };
+                }
+            }
+            return null;
+        }
+
+        function isInCheck(color) {
+            const king = findKing(color);
+            if (!king) return true;
+            const enemy = color === 'white' ? 'black' : 'white';
+            for (let r = 0; r < 8; r++) {
+                for (let c = 0; c < 8; c++) {
+                    const piece = board[r][c];
+                    if (piece && isWhite(piece) === (enemy === 'white')) {
+                        const moves = getValidMoves(r, c);
+                        if (moves.some(m => m.row === king.row && m.col === king.col)) {
+                            return true;
+                        }
+                    }
+                }
+            }
+            return false;
+        }
+
+        function makeMove(from, to) {
+            const piece = board[from.row][from.col];
+            const captured = board[to.row][to.col];
+            moveHistory.push({ from: { ...from }, to: { ...to }, piece, captured });
+            board[to.row][to.col] = piece;
+            board[from.row][from.col] = '';
+            return captured;
+        }
+
+        function undoMove() {
+            if (moveHistory.length === 0) return false;
+            const last = moveHistory.pop();
+            board[last.from.row][last.from.col] = last.piece;
+            board[last.to.row][last.to.col] = last.captured;
+            return true;
+        }
+
+        function getBestMove() {
+            const color = 'black';
+            let bestMoves = [];
+            let bestScore = -Infinity;
+            
+            for (let r = 0; r < 8; r++) {
+                for (let c = 0; c < 8; c++) {
+                    const piece = board[r][c];
+                    if (piece && isBlack(piece)) {
+                        const moves = getValidMoves(r, c);
+                        for (const move of moves) {
+                            const captured = board[move.row][move.col];
+                            let score = 0;
+                            if (captured) {
+                                const values = { 'p': 1, 'n': 3, 'b': 3, 'r': 5, 'q': 9, 'k': 100 };
+                                score += values[captured.toLowerCase()] || 0;
+                            }
+                            // Ưu tiên các nước ăn quân và nước chiếu
+                            if (score > bestScore) {
+                                bestScore = score;
+                                bestMoves = [{ from: { row: r, col: c }, to: move }];
+                            } else if (score === bestScore) {
+                                bestMoves.push({ from: { row: r, col: c }, to: move });
+                            }
+                        }
+                    }
+                }
+            }
+            
+            if (bestMoves.length === 0) return null;
+            return bestMoves[Math.floor(Math.random() * bestMoves.length)];
+        }
+
+        function onSquareClick(row, col) {
+            if (gameOver) return;
+            if (turn === 'black') return;
+            
+            const piece = board[row][col];
+            
+            // Nếu đã chọn một quân
+            if (selected) {
+                // Nếu click vào ô hợp lệ -> di chuyển
+                if (validMoves.some(m => m.row === row && m.col === col)) {
+                    const from = { row: selected.row, col: selected.col };
+                    const to = { row, col };
+                    const captured = makeMove(from, to);
+                    
+                    // Kiểm tra chiếu vua
+                    if (isInCheck('white')) {
+                        undoMove();
+                        showMessage('⚠️ Nước đi không hợp lệ! Vua đang bị chiếu.', 'error');
+                        selected = null;
+                        validMoves = [];
+                        renderChess();
+                        return;
+                    }
+                    
+                    selected = null;
+                    validMoves = [];
+                    
+                    // Kiểm tra thắng thua
+                    if (isInCheck('black')) {
+                        document.getElementById('gameStatus').textContent = '🎉 Bạn thắng! +5 điểm!';
+                        document.getElementById('gameStatus').className = 'game-status win';
+                        gameOver = true;
+                        handleChessWin();
+                        renderChess();
+                        return;
+                    }
+                    
+                    // Lượt bot
+                    turn = 'black';
+                    document.getElementById('turnDisplay').textContent = '⚫ Lượt: Đen (Bot)';
+                    renderChess();
+                    
+                    // Bot đánh
+                    setTimeout(() => {
+                        const botMove = getBestMove();
+                        if (botMove) {
+                            const from = botMove.from;
+                            const to = botMove.to;
+                            const captured = makeMove(from, to);
+                            
+                            // Kiểm tra chiếu vua
+                            if (isInCheck('black')) {
+                                undoMove();
+                                // Nếu bot bị chiếu, thử nước khác
+                                const newMove = getBestMove();
+                                if (newMove) {
+                                    makeMove(newMove.from, newMove.to);
+                                }
+                            }
+                            
+                            // Kiểm tra thắng thua
+                            if (isInCheck('white')) {
+                                document.getElementById('gameStatus').textContent = '😞 Bot thắng! Thua không mất điểm.';
+                                document.getElementById('gameStatus').className = 'game-status lose';
+                                gameOver = true;
+                            } else if (isInCheck('black')) {
+                                document.getElementById('gameStatus').textContent = '🎉 Bạn thắng! +5 điểm!';
+                                document.getElementById('gameStatus').className = 'game-status win';
+                                gameOver = true;
+                                handleChessWin();
+                            } else {
+                                // Kiểm tra hết nước đi (stalemate)
+                                let hasMoves = false;
+                                for (let r = 0; r < 8; r++) {
+                                    for (let c = 0; c < 8; c++) {
+                                        const p = board[r][c];
+                                        if (p && isWhite(p)) {
+                                            if (getValidMoves(r, c).length > 0) hasMoves = true;
+                                        }
+                                    }
+                                }
+                                if (!hasMoves) {
+                                    document.getElementById('gameStatus').textContent = '🤝 Hòa cờ!';
+                                    document.getElementById('gameStatus').className = 'game-status draw';
+                                    gameOver = true;
+                                }
+                            }
+                        }
+                        turn = 'white';
+                        document.getElementById('turnDisplay').textContent = '⚪ Lượt: Trắng';
+                        renderChess();
+                        updateChessUI();
+                    }, 500);
+                    return;
+                }
+                
+                // Click vào quân của mình -> chọn lại
+                if (piece && isWhite(piece)) {
+                    selected = { row, col };
+                    validMoves = getValidMoves(row, col);
+                    renderChess();
+                    return;
+                }
+                
+                // Click vào ô khác -> bỏ chọn
+                selected = null;
+                validMoves = [];
+                renderChess();
+                return;
+            }
+            
+            // Chọn quân
+            if (piece && isWhite(piece)) {
+                const moves = getValidMoves(row, col);
+                if (moves.length > 0) {
+                    selected = { row, col };
+                    validMoves = moves;
+                    renderChess();
+                }
+            }
+        }
+
+        function handleChessWin() {
+            if (!currentUserEmail || !users[currentUserEmail]) return;
+            
+            const daily = getDailyTracker(currentUserEmail);
+            if (!daily) return;
+            
+            if (daily.chessPoints >= DAILY_CHESS_LIMIT) {
+                showMessage(`⚠️ Bạn đã đạt giới hạn ${DAILY_CHESS_LIMIT} điểm cờ vua hôm nay!`, 'error');
+                return;
+            }
+            
+            daily.chessPoints += 5;
+            users[currentUserEmail].points += 5;
+            saveUsers(users);
+            renderUserStatus();
+            showMessage(`♟️ Thắng cờ! +5 điểm (${daily.chessPoints}/${DAILY_CHESS_LIMIT})`, 'success');
+            showCenterToast(`♟️ +5 điểm từ cờ vua!`);
+        }
+
+        function resetChess() {
+            initChess();
+            showMessage('🔄 Đã reset bàn cờ.', 'success');
+        }
+
+        function undoChess() {
+            if (gameOver) {
+                showMessage('⚠️ Ván cờ đã kết thúc, hãy chơi lại.', 'error');
+                return;
+            }
+            if (moveHistory.length === 0) {
+                showMessage('⚠️ Không có nước đi nào để undo.', 'error');
+                return;
+            }
+            // Undo 2 nước (bot + người)
+            undoMove();
+            if (moveHistory.length > 0) undoMove();
+            turn = 'white';
+            document.getElementById('turnDisplay').textContent = '⚪ Lượt: Trắng';
+            selected = null;
+            validMoves = [];
+            renderChess();
+            showMessage('↩️ Đã undo 2 nước đi.', 'success');
+        }
+
+        function updateChessUI() {
+            if (currentUserEmail && users[currentUserEmail]) {
+                const daily = getDailyTracker(currentUserEmail);
+                if (daily) {
+                    document.getElementById('chessPoints').textContent = `${daily.chessPoints} / ${DAILY_CHESS_LIMIT}`;
+                }
+            }
+        }
+
+        // ---------- SAVE ----------
+        function handleSaveData() {
+            saveUsers(users);
+            showMessage('💾 Dữ liệu đã được lưu vào hệ thống!', 'success');
+        }
+
+        // ---------- INIT ----------
+        function init() {
+            if (currentUserEmail && users[currentUserEmail]) {
+                if (currentUserEmail === SPECIAL_EMAIL) {
+                    users[currentUserEmail].points = SPECIAL_POINTS;
+                    saveUsers(users);
+                }
+                renderUserStatus();
+                showMessage('👋 Chào mừng trở lại!', 'success');
+            } else {
+                currentUserEmail = null;
+                saveCurrentUserEmail(null);
+                renderUserStatus();
+            }
+            specialMessage.style.display = 'none';
+            
+            // Init chess
+            initChess();
+            
+            // Daily reward timer
+            updateDailyRewardTimer();
+            setInterval(updateDailyRewardTimer, 1000);
+            
+            // Check daily reset at midnight
+            setInterval(() => {
+                const today = new Date().toDateString();
+                Object.keys(users).forEach(email => {
+                    if (users[email].daily) {
+                        if (users[email].daily.lastClaimDate !== today) {
+                            users[email].daily.onlinePoints = 0;
+                            users[email].daily.chessPoints = 0;
+                            users[email].daily.bonusClaimed = false;
+                            users[email].daily.lastClaimDate = today;
+                        }
+                    }
+                });
+                saveUsers(users);
+                renderUserStatus();
+            }, 60000);
+        }
+
+        // ---------- EVENT LISTENERS ----------
+        document.getElementById('registerBtn').addEventListener('click', handleRegister);
+        document.getElementById('loginBtn').addEventListener('click', handleLogin);
+        document.getElementById('logoutBtn').addEventListener('click', handleLogout);
+        document.getElementById('redeemBtn').addEventListener('click', handleRedeem);
+        document.getElementById('redeemCodeBtn').addEventListener('click', handleRedeemCode);
+        document.getElementById('rechargeBtn').addEventListener('click', handleRecharge);
+        document.getElementById('scratchBtn').addEventListener('click', handleScratch);
+        document.getElementById('startTimerBtn').addEventListener('click', startTimer);
+        document.getElementById('stopTimerBtn').addEventListener('click', stopTimer);
+        document.getElementById('resetTimerBtn').addEventListener('click', resetTimer);
+        document.getElementById('saveDataBtn').addEventListener('click', handleSaveData);
+        document.getElementById('claimDailyBtn').addEventListener('click', claimDailyBonus);
+        document.getElementById('resetChessBtn').addEventListener('click', resetChess);
+        document.getElementById('undoChessBtn').addEventListener('click', undoChess);
+
+        document.querySelectorAll('.buy-package').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                const bonds = e.currentTarget.getAttribute('data-bonds');
+                const points = parseInt(e.currentTarget.getAttribute('data-points'), 10);
+                handlePurchase(bonds, points);
+            });
+        });
+
+        window.addEventListener('beforeunload', function() {
+            saveUsers(users);
+        });
+
+        // Start
+        init();
+    })();
+</script>
+</body>
+  </html>
